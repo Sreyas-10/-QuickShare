@@ -1,0 +1,96 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        ```
+        <h1>⚡ QuickShare</h1>
+        <p>Wireless Device To Device Sharing</p>
+
+        <div class="card">
+
+            <button id="createSession">
+                🚀 Create Session
+            </button>
+
+            <div id="sessionContainer" style="display:none;">
+
+                <h2>Your Session Code</h2>
+
+                <div id="generatedCode">
+                    ------
+                </div>
+
+                <button id="copyCode">
+                    📋 Copy Code
+                </button>
+
+            </div>
+
+            <hr>
+
+            <input type="text" id="joinCode" placeholder="Enter Session Code">
+
+            <button id="joinBtn">
+                🔗 Join Session
+            </button>
+
+            <div id="status">
+                Ready
+            </div>
+
+            <hr>
+
+            <input type="text" id="messageInput" placeholder="Type a message">
+
+            <button id="sendMessage">
+                💬 Send Message
+            </button>
+
+            <hr>
+
+            <input type="file" id="fileInput" multiple>
+
+            <button id="sendFile">
+                📁 Send File
+            </button>
+
+            <div id="fileStatus">
+                No File Selected
+            </div>
+
+            <hr>
+
+            <div id="messages">
+                <div class="credit">
+                    Designed by
+                    <span>Sreyas A</span>
+                </div>
+            </div>
+
+        </div>
+        ```
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
